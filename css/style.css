@@ -653,3 +653,14 @@ body.has-promo .nav:not(.scrolled) { top: 58px; }
 
 .promo-bar .promo-note { font-weight: 700; opacity: .95; }
 .pay-note { margin-top: 8px; font-weight: 700; font-size: 14px; color: var(--text, #fff); }
+
+/* Hero: linijki informacyjne jako zwykly tekst (bez pulsujacych kropek i plakietki) */
+.hero-pills { gap: 4px; }
+.hero-pills .dot, .hero-pills .live { display: none; }
+.hero-pills .news-line, .hero-pills .pill {
+  font-family: Georgia, "Times New Roman", serif; font-size: 17px; line-height: 1.5; letter-spacing: 0;
+  padding: 0; border: 0; border-radius: 0; background: none; color: var(--dim); flex-basis: 100%;
+}
+.hero-pills .news-line { color: var(--text); }
+.hero-pills .news-line u { text-decoration-color: rgba(255, 255, 255, .45); }
+.hero-pills .pill:hover { color: var(--text); border: 0; }
